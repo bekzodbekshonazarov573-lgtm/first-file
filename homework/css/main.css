@@ -1,0 +1,685 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul, ol{
+  list-style-type: none;
+}
+a{
+  text-decoration: none;
+}
+.container{
+  max-width: 1255px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+body{
+  color: black;
+}
+/* roboto-100 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 100;
+  src: url('../fonts/roboto-v51-latin-100.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-200 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 200;
+  src: url('../fonts/roboto-v51-latin-200.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-300 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  src: url('../fonts/roboto-v51-latin-300.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/roboto-v51-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/roboto-v51-latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/roboto-v51-latin-600.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/roboto-v51-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-800 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 800;
+  src: url('../fonts/roboto-v51-latin-800.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-900 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  src: url('../fonts/roboto-v51-latin-900.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+.header {
+}
+.container {
+}
+.header-inner {
+  padding-top: 44px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header-list {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.header-item {
+  font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+color: black;
+display: flex;
+align-items: center;
+}
+.header-item img{
+  margin-left: 8px;
+}
+/* hero  */
+.hero {
+
+}
+.hero-inner {
+  padding-top: 70px;
+  padding-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.hero-box {
+  max-width: 715px;
+}
+.hero-title {
+  font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 72px;
+leading-trim: NONE;
+line-height: 82.5px;
+letter-spacing: 2px;
+margin-bottom: 34px;
+}
+.hero-title span{
+color: #FF8A56;
+}
+.hero-text {
+  font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 22px;
+leading-trim: NONE;
+line-height: 33px;
+letter-spacing: 0%;
+margin-bottom: 38px;
+}
+.hero-inner-box {
+  display: flex;
+  align-items: center;
+}
+.hero-btn {
+  font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 18px;
+letter-spacing: 0%;
+background-color: black;
+color: white;
+border: none;
+padding: 20px 40px;
+}
+.hero-btn-next {
+  font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 18px;
+letter-spacing: 0%;
+background-color: rgb(252, 251, 251);
+color: rgb(33, 32, 32);
+border: none;
+padding: 20px 40px;
+}
+.hero-img {
+  margin-left: 14px;
+}
+/* logo  */
+.logo-container{
+max-width: 862px;
+margin: 0 auto;
+}
+
+.logo-inner {
+  padding-top: 77px;
+  padding-bottom: 80px;
+}
+.logo-tittle {
+  font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 18px;
+letter-spacing: 0%;
+margin-bottom: 45px;
+text-align: center;
+}
+.logo-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo-img {
+}
+/* service  */
+.service {
+    padding: 100px 0;
+    background-color: #ffffff;
+    width: 100%;
+}
+
+/* Figma maketidagi asosiy blok o'lchami: 1098px */
+.container-s {
+    max-width: 1098px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px; /* Ekran qisqarganda chekka yopishmasligi uchun */
+}
+
+/* ======================================================= */
+/* 2. SARLAVHALAR QISMI (SERVICES & DESIGN THAT SOLVES...) */
+/* ======================================================= */
+.s-inner {
+    text-align: center;
+    margin-bottom: 60px; /* Sarlavha va kartalar orasidagi masofa */
+}
+
+/* Kichik qizil sarlavha */
+.org-title {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 22px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #FF5E69;
+    margin-bottom: 16px;
+}
+
+/* Katta sarlavhani o'rab turgan blok (Figma o'lchami: 810px) */
+.s-title {
+    max-width: 810px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Sarlavhaning ichidagi asosiy matn (Ustma-ust tushishni to'g'rilash) */
+.s-title h1 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 54px;
+    line-height: 64px; /* Harflar va satrlar erkin joylashishi uchun */
+    letter-spacing: -0.5px;
+    color: #000000;
+    display: block;    /* Matn siqilib qolmasdan blok bo'ylab yoyiladi */
+}
+
+/* ======================================================= */
+/* 3. UCHTA USTUNLI KARTALAR QISMI (Figma o'lchami: 381px)   */
+/* ======================================================= */
+.service-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 90px; /* Ustunlar orasidagi Figma masofasi */
+    align-items: flex-start;
+}
+
+/* Har bir individual karta (Figma o'lchami: 306px x 381px) */
+.service-card {
+    width: 306px; /* Aniq maket o'lchami */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Karta ichidagi rasm (ikonka) */
+.card-icon {
+    display: inline-block;
+    margin-bottom: 24px;
+}
+
+/* Ustunlar ichidagi sarlavhalar (What I can do for you...) */
+.card-title, 
+.card-title-1, 
+.card-title-2, 
+.card-title-3 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    color: #000000;
+    margin-bottom: 16px;
+}
+
+/* Ustunlar ichidagi qisqa matnlar */
+.card-text, 
+.card-text-2, 
+.card-text-3 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    color: #666666;
+    margin-bottom: 24px;
+}
+
+/* Navigatsiya linklarini ro'yxat shakliga keltirish */
+.service-card nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Ro'yxatdagi markerli havolalar (`• Design Strategy`) */
+.service-card nav a {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 22px;
+    color: #000000;
+    text-decoration: none;
+    position: relative;
+    padding-left: 20px; /* Marker uchun chapdan joy */
+    display: block;     /* Har biri alohida qatordan chiqishi shart */
+}
+
+/* Figma maketidagi nuqta (bullet) markerini yasash */
+.service-card nav a::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #000000;
+    font-size: 18px;
+}
+
+.service-card nav a:hover {
+    text-decoration: underline;
+}
+
+/* ======================================================= */
+/* 4. RESPONSIVE (EKRAN KICHRAYGANDA BUZILMASLIGI UCHUN)   */
+/* ======================================================= */
+@media (max-width: 1024px) {
+    .service-box {
+        gap: 40px; /* Ekran biroz kichrayganda masofa qisqaradi */
+    }
+}
+
+@media (max-width: 920px) {
+    .s-title h1 {
+        font-size: 42px;
+        line-height: 52px;
+    }
+    
+    .service-box {
+        flex-wrap: wrap;       /* Kartalar yonga sig'masa pastga tushadi */
+        justify-content: center;
+    }
+    
+    .service-card {
+        width: 100%;           /* Planshet va telefonda to'liq kenglik */
+        max-width: 340px;
+        margin-bottom: 40px;
+    }
+}
+
+@media (max-width: 576px) {
+    .s-title h1 {
+        font-size: 32px;
+        line-height: 40px;
+    }
+}
+.projects {
+}
+.container-p {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 80px 112px;
+}
+.projects-inner {
+}
+.projects-tittle {
+  font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 22px;
+leading-trim: NONE;
+line-height: 22px;
+letter-spacing: 4px;
+text-transform: uppercase;
+color: #B16CEA;
+  width: 544px;
+  height: 162px;
+}
+.pprojects-title {
+ 
+color: black;
+margin: 20px;
+}
+.button-projects-btn {
+  width: 201px;
+  height: 58px;
+  color: black;
+  padding: 20px 30px;
+}
+.projects-box {
+}
+.projects-card {
+
+}
+.button {
+}
+.p-btn {
+   width: 201px;
+  height: 58px;
+ color: white;
+  padding: 20px 30px;
+  margin-left: 1134px;
+  background-color: #000000;
+}
+/* blog  */
+.Blogs {
+}
+.container-Blog {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  background-color: #000000;
+  padding: 42px 112px;
+}
+.Blog-title {
+  color: white;
+}
+.b {
+  font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 22px;
+leading-trim: NONE;
+line-height: 22px;
+letter-spacing: 4px;
+text-transform: uppercase;
+color: #FFA84B;
+}
+.bb {
+  font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 54px;
+leading-trim: NONE;
+line-height: 59.4px;
+letter-spacing: 1px;
+color: white;
+}
+.blog-img {
+  margin-left: 634px;
+}
+/* product  */
+.product {
+}
+.container-product {
+  max-width: 1440px;
+  width: 100%;
+  margin: 20px auto;
+  padding: 40px 112px;
+}
+.product-inner {
+}
+.product-tittle {
+  margin-bottom: 30px;
+  font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 22px;
+leading-trim: NONE;
+line-height: 22px;
+letter-spacing: 4px;
+text-transform: uppercase;
+color: #FF5E69;
+width: 290px;
+height: 22px;
+padding-top: 80px;
+}
+.product-text {
+  font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 22px;
+leading-trim: NONE;
+line-height: 40px;
+letter-spacing: 0%;
+color: #666666;
+width: 625px;
+margin-left: 703px;
+margin-bottom: 60px;
+}
+.product-image {
+}
+.product-tittle-2 {
+  
+  font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 54px;
+leading-trim: NONE;
+line-height: 59.4px;
+letter-spacing: 1px;
+color: #000000;
+width: 273px;
+height: 60px;
+padding-top: 80px;
+}
+.Education {
+}
+.container-Education {
+  max-width: 1215px;
+  width: 100%;
+  margin: 20px auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.Education-inner {
+}
+.Education-tittle {
+  font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 36px;
+leading-trim: NONE;
+line-height: 36px;
+letter-spacing: 0%;
+color: #000000;
+}
+.Education-image {
+}
+/* Testimonials  */
+.Testimonials {
+}
+.container-testimonials {
+  max-width: 1440px;
+  width: 100%;
+  margin: 40px auto;
+  padding: 80px 113px;
+}
+.testimonials-inner {
+}
+.testimonials-tittle {
+  font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 22px;
+leading-trim: NONE;
+line-height: 22px;
+letter-spacing: 4px;
+text-transform: uppercase;
+color: #4353FF;
+  width: 212px;
+  height: 22px;
+  padding: 20px 10px;
+}
+.t-t-title {
+  font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 54px;
+leading-trim: NONE;
+line-height: 59.4px;
+letter-spacing: 1px;
+color: #000000;
+padding: 40px 10px;
+}
+.t-image {
+  
+}
+.t-image-2 {
+  width: 583px;
+  height: 425px;
+  margin-left: 744px;
+  
+}
+/* FAQ  */
+.faq {
+}
+.container-faq {
+  max-width: 1440px;
+  width: 100%;
+  margin: 10px auto;
+  background-color: #000000;
+}
+
+.faq-inner {
+}
+.faq-tittle {
+  text-align: center;
+  width: 82px;
+  height: 24px;
+  padding: 10px 5px;
+  font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 22px;
+leading-trim: NONE;
+line-height: 22px;
+letter-spacing: 4px;
+text-transform: uppercase;
+color: #FF8A56;
+margin-left: auto;
+margin-right: auto;
+}
+.faq-t-2 {
+  width: 736px;
+  height: 59px;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 54px;
+leading-trim: NONE;
+line-height: 59.4px;
+letter-spacing: 1px;
+color:#FFFFFF;
+}
+.faq-box {
+  display: flex;
+}
+.f-card {
+  width: 583px;
+  height: 428px;
+  font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 31.2px;
+letter-spacing: 0.3px;
+color: #FFFFFF;
+}
+.f-card-2 {
+  width: 583px;
+  height: 428px;
+  font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 31.2px;
+letter-spacing: 0.3px;
+color: white;
+margin-left: 744px;
+}
+/* footer  */
+.footer {
+}
+.container-footer {
+  max-width: 1440px;
+  width: 100%;
+  margin: 20px auto;
+  background-color: #000000;
+}
+.footer-inner {
+}
+.footer-tittle {
+}
+.footer-t-2 {
+}
+.text-footer {
+}
